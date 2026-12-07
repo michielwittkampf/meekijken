@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Meekijken</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <header>
+      <h1>Meekijken</h1>
+      <p id="who" class="muted"></p>
+    </header>
+
+    <section id="status" class="card">
+      <p id="status-text">Verbinden…</p>
+    </section>
+
+    <section id="stage" hidden>
+      <video id="video" autoplay playsinline muted></video>
+      <p id="source" class="badge"></p>
+    </section>
+
+    <section id="actions">
+      <button id="call" class="big green" disabled>Bel mam</button>
+      <button id="hangup" class="big red" hidden>Ophangen</button>
+      <div id="incall-tools" class="row" hidden>
+        <button id="mic">Microfoon uit</button>
+        <button id="photo">Foto maken</button>
+        <button id="full">Groot beeld</button>
+      </div>
+    </section>
+
+    <p class="muted small">Mam neemt zelf op. Zonder haar "Opnemen" zie en hoor je niets.</p>
+  </main>
+
+  <script src="vendor/livekit-client-2.26.2.umd.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
